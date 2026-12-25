@@ -8,7 +8,7 @@ Official code of the article:
 TF-WAN solves the forward problem and the inverse problem for
 
 $$
-\partial_t^{\beta}u-\nabla\!\cdot\!\big(D_\mu\nabla u\big)+\lambda_\alpha\,\mathcal A_\alpha u=f\quad\text{in }\Omega\times(0,T),\qquad u=0\ \text{on }\partial\Omega,\qquad u(0)=u_0,
+\partial_t^{\beta}u-\nabla \cdot \big(D_\mu\nabla u\big)+\lambda_\alpha\,\mathcal A_\alpha u=f\quad\text{in }\Omega\times(0,T),\qquad u=0\ \text{on }\partial\Omega,\qquad u(0)=u_0,
 $$
 
 where $\partial_t^\beta$ is the Caputo derivative of order $\beta\in(0,1)$, $\mathcal A_\alpha$ is a two-sided Riemann–Liouville dispersion operator of order $2-\alpha$, and $D_\mu=\sum_k\mu_k\mathbf 1_{\Omega_k}$ is piecewise constant. The domain is an interval ($d=1$) or a square ($d=2$).
@@ -18,14 +18,14 @@ where $\partial_t^\beta$ is the Caputo derivative of order $\beta\in(0,1)$, $\ma
 The solution is approximated by a generator that satisfies the initial and boundary conditions exactly,
 
 $$
-u_\theta(t,x)=u_0(x)+t^{\beta}\,\omega(x)\,N_\theta(t,x),
+u_\theta(t,x)=u_0(x)+t^{\beta} \omega(x) N_\theta(t,x),
 $$
 
 and the weak residual is tested by a second network $\varphi_\psi$ (the discriminator). Training solves the min–max problem
 
 $$
 \min_{\theta}\max_{\psi}\ \mathcal L_{\rm res}(\theta,\psi),\qquad
-\mathcal L_{\rm res}=\int_0^T\big\langle r(u_\theta(t)),\varphi_\psi(t)\big\rangle^2\,dt,\qquad
+\mathcal L_{\rm res}=\int_0^T\big\langle r(u_\theta(t)),\varphi_\psi(t)\big\rangle^2 dt,\qquad
 \varphi_\psi=\frac{\omega\,\Phi_\psi}{\sqrt{\|\nabla(\omega\,\Phi_\psi)\|^2+\kappa_0^2}},
 $$
 
